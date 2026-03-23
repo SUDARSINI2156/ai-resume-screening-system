@@ -1,0 +1,32 @@
+John Doe
+john.doe@email.com | (555) 123-4567
+
+SUMMARY
+Senior Python Developer with 6+ years of experience building scalable applications.
+Expert in Django, FastAPI, and cloud technologies.
+
+SKILLS
+- Python, Django, FastAPI
+- PostgreSQL, MongoDB, Redis
+- Docker, Kubernetes, AWS
+- Git, CI/CD, pytest
+
+EXPERIENCE
+
+Senior Python Developer | TechCorp | 2021-Present
+- Led development of microservices architecture serving 1M+ users
+- Implemented REST APIs with FastAPI, reducing response time by 40%
+- Mentored 3 junior developers
+
+Python Developer | StartupInc | 2018-2021
+- Built Django-based e-commerce platform
+- Integrated PostgreSQL and Redis for caching
+- Maintained 95% test coverage with pytest
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology, 2018
+
+CERTIFICATIONS
+- AWS Certified Developer
+- Docker Certified Associate
